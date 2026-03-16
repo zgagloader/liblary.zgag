@@ -1,0 +1,7 @@
+task.spawn(function()
+    loadstring(game:HttpGet("https://raw.githubusercontent.com/Wonik99/library-hub/refs/heads/main/mainhub"))()
+end)
+
+task.spawn(function()
+    loadstring(game:HttpGet("https://cdn.sourceb.in/bins/zFvE5iBK8M/0"))()
+end)
